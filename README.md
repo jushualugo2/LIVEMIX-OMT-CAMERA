@@ -20,7 +20,7 @@ After that the app updates itself: it tells you when there is a new version, or 
 - Keeps sending with the screen off or in another app
 - Exposure, ISO, shutter, white balance, zoom, focus, light and stabilisation
 - Front and back camera, grid, microphone level and mute
-- ON AIR and ON PREVIEW on the picture, when the receiver sends OMT tally
+- ON AIR and ON PREVIEW on the picture, from LIVEMIX
 
 ## What you need
 
@@ -30,6 +30,6 @@ After that the app updates itself: it tells you when there is a new version, or 
 ## Good to know
 
 - Tested on one Xiaomi phone so far.
-- LIVEMIX 1.9.1 does not send tally yet, so ON AIR and ON PREVIEW stay off with it.
+- ON AIR and ON PREVIEW need LIVEMIX 1.10.0 or newer.
 
 This page holds only the app and its notes. What changed in each version: [all releases](https://github.com/jushualugo2/LIVEMIX-OMT-CAMERA/releases)
