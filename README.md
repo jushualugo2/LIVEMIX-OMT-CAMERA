@@ -30,6 +30,7 @@ After that the app updates itself: it tells you when there is a new version, or 
 ## Good to know
 
 - Tested on one Xiaomi phone so far.
+- Turn off the phone's **Location** during a show: with it on, the phone looks for Wi-Fi networks now and then, and the picture can stop for a moment.
 - ON AIR and ON PREVIEW need LIVEMIX 1.10.0 or newer.
 
 This page holds only the app and its notes. What changed in each version: [all releases](https://github.com/jushualugo2/LIVEMIX-OMT-CAMERA/releases)
